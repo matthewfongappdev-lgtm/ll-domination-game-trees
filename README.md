@@ -1,6 +1,6 @@
 # Trees whose LL-domination game number equals their order (Problem 6.6 of Brešar et al.)
 
-Lean 4 proof by Matthew Fong (Tonbridge School, Tonbridge, UK), December 2026.
+Note: [PDF](paper/Fong-Bresar-Problem-6.6.pdf). Lean 4 proof by Matthew Fong (Tonbridge School, Tonbridge, UK), December 2026.
 
 **Source.** B. Brešar et al., *The variety of domination games*, arXiv:1807.02695, Problem 6.6.
 
