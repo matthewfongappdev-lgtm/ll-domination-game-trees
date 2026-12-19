@@ -1,0 +1,21 @@
+name: Build and check the Lean proofs
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Lean, download the Mathlib cache and build
+        uses: leanprover/lean-action@v1
+        with:
+          use-mathlib-cache: true
+          build: true
+
+      - name: Check for sorry, axioms and re-check with leanchecker
+        run: bash scripts/check.sh

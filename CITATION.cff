@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite them as below."
+title: "Trees whose LL-domination game number equals their order (Problem 6.6 of Brešar et al.)"
+authors:
+  - family-names: Fong
+    given-names: Matthew
+    affiliation: "Tonbridge School, Tonbridge, UK"
+date-released: 2026-12-19
+version: "1.0.0"
+license: MIT
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
